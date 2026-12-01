@@ -34,7 +34,7 @@ Statisticien de formation (**Licence en Statistique et Économie Appliquée**, U
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/kalipaulo/3C-Data-">🌾 AGRIPULSE</a></h3>
+      <h3>🌾 AGRIPULSE</h3>
       <sub>Pipeline de données agricoles — Afrique subsaharienne</sub>
       <ul>
         <li><b>574 000+</b> relevés · <b>33</b> pays · <b>94</b> cultures (1980–2022)</li>
@@ -45,7 +45,9 @@ Statisticien de formation (**Licence en Statistique et Économie Appliquée**, U
       <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
       <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
       <br/><br/>
-      <a href="https://github.com/kalipaulo/3C-Data-">🔗 Voir le dépôt sur GitHub</a>
+      <a href="https://github.com/kalipaulo/3C-Data-">
+        <img src="https://img.shields.io/badge/Voir%20le%20repo-181717?style=flat-square&logo=github&logoColor=white" alt="Voir le repo"/>
+      </a>
     </td>
     <td width="50%" valign="top">
       <h3>🛡️ Benin Insights Challenge 2026</h3>
