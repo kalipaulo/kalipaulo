@@ -41,13 +41,18 @@ Statisticien de formation (**Licence en Statistique et Économie Appliquée**, U
         <li>Téléchargement, nettoyage & standardisation automatisés</li>
         <li>Tests <code>pytest</code>, dictionnaire de données, notebook documenté</li>
       </ul>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-      <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
-      <br/><br/>
-      <a href="https://github.com/kalipaulo/3C-Data-">
-        <img src="https://img.shields.io/badge/Voir%20le%20repo-181717?style=flat-square&logo=github&logoColor=white" alt="Voir le repo"/>
-      </a>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+        <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/>
+        <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest"/>
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="scikit-learn"/>
+        <img src="https://img.shields.io/badge/XGBoost-189AB0?style=flat-square" alt="XGBoost"/>
+        <img src="https://img.shields.io/badge/LightGBM-02569B?style=flat-square" alt="LightGBM"/>
+        <a href="https://github.com/kalipaulo/3C-Data-">
+          <img src="https://img.shields.io/badge/Voir%20le%20repo-181717?style=flat-square&logo=github&logoColor=white" alt="Voir le repo"/>
+        </a>
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3>🛡️ Benin Insights Challenge 2026</h3>
